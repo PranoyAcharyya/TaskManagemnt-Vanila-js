@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <h2>Task Manager</h2>
+
+  <form id="taskForm">
+    <input type="text" id="title" placeholder="Title" required />
+
+    <input type="text" id="description" placeholder="Description" />
+
+    <select id="priority">
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+
+    <input type="date" id="dueDate" />
+
+    <button type="submit">Save Task</button>
+  </form>
+
+  <div id="taskList"></div>
+    <script src="script.js"></script>
+</body>
+</html>

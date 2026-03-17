@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: #f5f7fb;
+  padding: 40px 20px;
+  color: #1f2937;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== Form ===== */
+form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+
+  display: grid;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input,
+select,
+textarea {
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+/* ===== Button ===== */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #6366f1;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #4f46e5;
+}
+
+/* ===== Task Cards ===== */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 15px;
+  margin-bottom: 12px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Completed */
+.completed {
+  background: #ecfdf5;
+  border-left: 4px solid #22c55e;
+  text-decoration: line-through;
+  opacity: 0.8;
+}
+
+/* ===== Text Styling ===== */
+.card h3 {
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 2px 0;
+}
+
+/* ===== Buttons inside card ===== */
+.card button {
+  margin-top: 8px;
+  margin-right: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+/* Different button colors */
+.card button:nth-child(1) {
+  background: #3b82f6;
+}
+
+.card button:nth-child(2) {
+  background: #ef4444;
+}
+
+.card button:nth-child(3) {
+  background: #10b981;
+}
+
+/* Hover */
+.card button:nth-child(1):hover {
+  background: #2563eb;
+}
+
+.card button:nth-child(2):hover {
+  background: #dc2626;
+}
+
+.card button:nth-child(3):hover {
+  background: #059669;
+}
